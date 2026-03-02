@@ -1,0 +1,41 @@
+*{
+    margin:0;
+    padding: 0%;
+}
+header{
+    
+    background-color: beige;
+
+    font-size:xx-large;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+color: rgb(67, 41, 52);
+
+    height: 10vh;
+}
+.ss{
+    background-color: rgb(108, 82, 42);
+    
+    font-size: larger;
+    text-align: center;
+}
+
+.game{
+    margin-top: 5vh;
+    height: 65vh;
+    background-color: black;
+    margin-left: 23vw;
+    margin-right: 23vw;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.box{
+    position: relative;
+    width:18vw;
+    text-align: center;
+     border: solid 2px white;
+     box-sizing: border-box;
+}
